@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>2026 F1 日本大獎賽觀賽指南</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans TC', 'Helvetica Neue', Arial, sans-serif;
+    color: #1a1a1a;
+    line-height: 1.6;
+    font-size: 10pt;
+    background: #fff;
+  }
+
+  @page {
+    size: A4;
+    margin: 15mm 18mm;
+  }
+
+  .page-break { page-break-before: always; }
+  .no-break { page-break-inside: avoid; }
+
+  /* Cover */
+  .cover {
+    text-align: center;
+    padding: 60px 20px 40px;
+    border-bottom: 4px solid #E10600;
+    margin-bottom: 30px;
+  }
+
+  .cover-flag { font-size: 48px; margin-bottom: 10px; }
+
+  .cover h1 {
+    font-size: 32pt;
+    font-weight: 900;
+    color: #E10600;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+  }
+
+  .cover h2 {
+    font-size: 14pt;
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 24px;
+  }
+
+  .cover-meta {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .cover-meta-item {
+    text-align: center;
+  }
+
+  .cover-meta-item .label {
+    font-size: 8pt;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+  }
+
+  .cover-meta-item .value {
+    font-size: 12pt;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+
+  /* Sections */
+  h2.section-title {
+    font-size: 16pt;
+    font-weight: 900;
+    color: #E10600;
+    border-left: 4px solid #E10600;
+    padding-left: 12px;
+    margin: 28px 0 12px;
+  }
+
+  h3 {
+    font-size: 11pt;
+    font-weight: 700;
+    margin: 14px 0 6px;
+    color: #333;
+  }
+
+  p, li {
+    font-size: 9.5pt;
+    color: #333;
+    line-height: 1.7;
+  }
+
+  ul { padding-left: 18px; margin: 6px 0; }
+  li { margin-bottom: 4px; }
+
+  /* Seat Info */
+  .seat-box {
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 12px 0;
+  }
+
+  .seat-box h3 { margin-top: 0; }
+
+  /* Two column */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  /* Rules Grid */
+  .rule-item {
+    border: 1px solid #ddd;
+    border-left: 4px solid #E10600;
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .rule-item h3 {
+    font-size: 10.5pt;
+    margin: 0 0 4px;
+    color: #1a1a1a;
+  }
+
+  .rule-item p {
+    font-size: 9pt;
+    margin: 0;
+    color: #555;
+  }
+
+  .rule-badge {
+    display: inline-block;
+    background: #fde8e8;
+    color: #E10600;
+    font-size: 7pt;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-bottom: 4px;
+  }
+
+  /* Team Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: 9pt;
+  }
+
+  th {
+    background: #f0f0f0;
+    text-align: left;
+    padding: 6px 10px;
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-bottom: 2px solid #ccc;
+  }
+
+  td {
+    padding: 6px 10px;
+    border-bottom: 1px solid #eee;
+  }
+
+  tr:hover td { background: #fafafa; }
+
+  .team-color-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 7pt;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+    margin-left: 4px;
+  }
+
+  .badge-new { background: #fde8e8; color: #E10600; }
+  .badge-champ { background: #fef9e7; color: #b8860b; }
+
+  /* Callout */
+  .callout {
+    background: #fef9e7;
+    border: 1px solid #f0e0a0;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: 9pt;
+  }
+
+  .callout strong { color: #b8860b; }
+
+  /* Schedule */
+  .schedule-day {
+    margin-bottom: 16px;
+    page-break-inside: avoid;
+  }
+
+  .day-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+  }
+
+  .day-badge {
+    background: #E10600;
+    color: #fff;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 9pt;
+  }
+
+  .day-label {
+    font-weight: 700;
+    font-size: 11pt;
+  }
+
+  .schedule-table td { padding: 4px 10px; }
+  .schedule-table .f1-session { font-weight: 700; color: #E10600; }
+  .schedule-table .highlight { font-weight: 900; color: #E10600; font-size: 10pt; }
+
+  /* Storyline */
+  .storyline-item {
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+    page-break-inside: avoid;
+  }
+
+  .storyline-item:last-child { border-bottom: none; }
+
+  .storyline-item h3 {
+    font-size: 10.5pt;
+    margin-bottom: 3px;
+  }
+
+  .storyline-item p {
+    font-size: 9pt;
+    color: #555;
+  }
+
+  /* Tips */
+  .tip-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 10px 0;
+  }
+
+  .tip-item {
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 10px 12px;
+    page-break-inside: avoid;
+  }
+
+  .tip-item h4 {
+    font-size: 9.5pt;
+    margin-bottom: 3px;
+    color: #1a1a1a;
+  }
+
+  .tip-item p {
+    font-size: 8.5pt;
+    color: #666;
+    margin: 0;
+  }
+
+  /* Footer */
+  .footer {
+    margin-top: 30px;
+    padding-top: 12px;
+    border-top: 1px solid #ddd;
+    text-align: center;
+    font-size: 8pt;
+    color: #999;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<div class="cover">
+  <div class="cover-flag">&#127471;&#127477; &#127937;</div>
+  <h1>2026 F1 JAPAN GP</h1>
+  <h2>鈴鹿賽道觀賽指南</h2>
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <div class="label">日期</div>
+      <div class="value">2026 / 3 / 27 - 29</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">賽道</div>
+      <div class="value">鈴鹿國際賽車場</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">座位</div>
+      <div class="value">Grandstand B2 Upper - Zone 3</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">賽季回合</div>
+      <div class="value">第 3 站 / 共 24 站</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== YOUR SEAT ===== -->
+<h2 class="section-title">你的座位：B2 Upper - Zone 3</h2>
+<p>Grandstand B2 Upper 是鈴鹿賽道最經典的看台之一，正對 Turn 1 & Turn 2 &mdash; 賽道最主要的超車區域。</p>
+
+<div class="two-col">
+  <div class="seat-box">
+    <h3>位置優勢</h3>
+    <ul>
+      <li>正對 T1 & T2，最主要的超車區域</li>
+      <li>Zone 3 靠近大直線側，可看到全速衝向 T1 重煞入彎</li>
+      <li>Upper 層視野開闊，無防護網遮擋，適合拍照</li>
+      <li>附近設有大螢幕可同步觀看轉播</li>
+      <li>可欣賞車輛消失在 S 彎的壯觀畫面</li>
+    </ul>
+  </div>
+  <div class="seat-box">
+    <h3>交通動線</h3>
+    <ul>
+      <li>從 GP 廣場步行約 10-15 分鐘（去程下坡、回程上坡）</li>
+      <li>建議使用 1st Corner Gate 進出，大幅縮短距離</li>
+      <li>從伊勢鐵道鈴鹿賽道稻邊站可直接從第一彎入口進場</li>
+      <li>三日通票涵蓋週五至週日全部場次</li>
+    </ul>
+  </div>
+</div>
+
+<div class="callout">
+  <strong>去年新加坡 vs 今年鈴鹿：</strong>鈴鹿是 F1 賽曆上唯一的 8 字型賽道，與新加坡街道賽截然不同。永久賽道意味著車速更高、彎道更流暢。你的 B2 看台正位於最刺激的煞車區！
+</div>
+
+<!-- ===== REGULATION CHANGES ===== -->
+<div class="page-break"></div>
+<h2 class="section-title">2026 賽季重大規則變革</h2>
+<p style="margin-bottom: 12px;">F1 史上最大幅度的規則改革 &mdash; 全新時代正式開啟。</p>
+
+<div class="rule-item">
+  <div class="rule-badge">核心變革</div>
+  <h3>主動式空力套件取代 DRS</h3>
+  <p>前翼和後翼可主動調整角度。彎道中保持抓地力，指定直線上開啟低阻力模式增加極速。每位車手每圈都能使用，不需追到前車一秒內。</p>
+</div>
+
+<div class="rule-item">
+  <div class="rule-badge">全新系統</div>
+  <h3>超車模式（Overtake Mode）</h3>
+  <p>追擊車輛在偵測點追到前車一秒內，下一整圈可獲得額外電力輸出（+0.5MJ）。類似遊戲中的加速道具，在 T1 入彎處就是超車攻防關鍵！</p>
+</div>
+
+<div class="rule-item">
+  <div class="rule-badge">動力革新</div>
+  <h3>動力單元大改：50/50 油電分配</h3>
+  <p>仍為 1.6L V6 渦輪混合動力，但電動馬達輸出增為三倍，達成 50:50 油電分配。取消 MGU-H，ERS 每圈可收集雙倍能量（最高 9MJ）。</p>
+</div>
+
+<div class="rule-item">
+  <div class="rule-badge">車身設計</div>
+  <h3>更小、更輕、更靈活的賽車</h3>
+  <p>軸距縮短 200mm、車身窄 100mm、最低重量降至 768kg。移除文丘里隧道底板，目標：後車在 20m 後方仍保留 90% 下壓力。</p>
+</div>
+
+<div class="rule-item">
+  <div class="rule-badge">永續燃料</div>
+  <h3>100% 先進永續燃料</h3>
+  <p>F1 史上首次全面使用先進永續燃料，來源包括碳捕捉、城市廢棄物和非食用生質能源。</p>
+</div>
+
+<div class="rule-item">
+  <div class="rule-badge">場上變化</div>
+  <h3>22 台車 & 排位賽新制</h3>
+  <p>11 支車隊、22 位車手。Q1 與 Q2 各淘汰 6 位車手。罰則系統調整，僅對危險或故意行為給予罰分。</p>
+</div>
+
+<!-- ===== TEAMS & DRIVERS ===== -->
+<div class="page-break"></div>
+<h2 class="section-title">2026 車隊與車手陣容</h2>
+<p style="margin-bottom: 10px;">11 支車隊、22 位車手 &mdash; 十年來最大的參賽陣容。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>車隊</th>
+      <th>動力單元</th>
+      <th>車手 1</th>
+      <th>車手 2</th>
+      <th>備註</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="team-color-dot" style="background:#FF8000;"></span>McLaren</td>
+      <td>Mercedes</td>
+      <td>Lando Norris</td>
+      <td>Oscar Piastri</td>
+      <td><span class="badge badge-champ">衛冕冠軍</span></td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#27F4D2;"></span>Mercedes</td>
+      <td>Mercedes</td>
+      <td>George Russell</td>
+      <td>Kimi Antonelli</td>
+      <td>澳洲站 1-2</td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#3671C6;"></span>Red Bull</td>
+      <td>Red Bull-Ford</td>
+      <td>Max Verstappen</td>
+      <td>Isack Hadjar</td>
+      <td>自製新引擎</td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#E8002D;"></span>Ferrari</td>
+      <td>Ferrari</td>
+      <td>Charles Leclerc</td>
+      <td>Lewis Hamilton</td>
+      <td>Hamilton 第二年</td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#64C4FF;"></span>Williams</td>
+      <td>Mercedes</td>
+      <td>Alex Albon</td>
+      <td>Carlos Sainz</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#6692FF;"></span>Racing Bulls</td>
+      <td>Red Bull-Ford</td>
+      <td>Liam Lawson</td>
+      <td>Arvid Lindblad</td>
+      <td><span class="badge badge-new">唯一新秀</span></td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#229971;"></span>Aston Martin</td>
+      <td>Honda</td>
+      <td>Fernando Alonso</td>
+      <td>Lance Stroll</td>
+      <td><span class="badge badge-new">Honda 新合作</span></td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#FF87BC;"></span>Alpine</td>
+      <td>Mercedes</td>
+      <td>Pierre Gasly</td>
+      <td>Franco Colapinto</td>
+      <td><span class="badge badge-new">新引擎</span></td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#B6BABD;"></span>Haas</td>
+      <td>Ferrari</td>
+      <td>Esteban Ocon</td>
+      <td>Oliver Bearman</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#52E252;"></span>Audi</td>
+      <td>Audi（自製）</td>
+      <td>Nico H&uuml;lkenberg</td>
+      <td>Gabriel Bortoleto</td>
+      <td><span class="badge badge-new">新廠隊</span></td>
+    </tr>
+    <tr>
+      <td><span class="team-color-dot" style="background:#555;"></span>Cadillac</td>
+      <td>Ferrari</td>
+      <td>Sergio P&eacute;rez</td>
+      <td>Valtteri Bottas</td>
+      <td><span class="badge badge-new">全新車隊</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ===== STANDINGS ===== -->
+<h2 class="section-title">目前積分榜（澳洲站 R01 後）</h2>
+<p style="margin-bottom: 6px; font-size: 8.5pt; color: #888;">中國大獎賽（R02, 3/15）成績待更新，日本站為 R03。</p>
+
+<table>
+  <thead>
+    <tr><th>名次</th><th>車手</th><th>車隊</th><th>積分</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong style="color:#b8860b;">1</strong></td><td>George Russell</td><td>Mercedes</td><td>25</td></tr>
+    <tr><td><strong style="color:#888;">2</strong></td><td>Kimi Antonelli</td><td>Mercedes</td><td>18</td></tr>
+    <tr><td><strong style="color:#cd7f32;">3</strong></td><td>Charles Leclerc</td><td>Ferrari</td><td>15</td></tr>
+    <tr><td>4</td><td>Lewis Hamilton</td><td>Ferrari</td><td>12</td></tr>
+    <tr><td>5</td><td>Lando Norris</td><td>McLaren</td><td>10</td></tr>
+    <tr><td>6</td><td>Max Verstappen</td><td>Red Bull</td><td>8</td></tr>
+    <tr><td>7</td><td>Oliver Bearman</td><td>Haas</td><td>6</td></tr>
+    <tr><td>8</td><td>Arvid Lindblad</td><td>Racing Bulls</td><td>4</td></tr>
+    <tr><td>9</td><td>Gabriel Bortoleto</td><td>Audi</td><td>2</td></tr>
+    <tr><td>10</td><td>Pierre Gasly</td><td>Alpine</td><td>1</td></tr>
+  </tbody>
+</table>
+
+<div class="callout">
+  <strong>澳洲站亮點：</strong>Russell 生涯首度領跑積分榜。衛冕冠軍 Norris 僅第五。Verstappen 從後方殺到第六展現王者實力，但隊友 Hadjar 引擎起火退賽。唯一新秀 Lindblad（18歲）首戰即拿分。
+</div>
+
+<!-- ===== STORYLINES ===== -->
+<div class="page-break"></div>
+<h2 class="section-title">本季必看故事線</h2>
+
+<div class="storyline-item">
+  <h3>Mercedes 的逆襲 &mdash; 新時代的王者？</h3>
+  <p>自 2021 年以來首度揭幕戰包辦冠亞軍。Russell 與 19 歲 Antonelli 的新銳組合能否挑戰年度冠軍？Mercedes 引擎供應 McLaren、Williams、Alpine，佔近半數場上車輛。</p>
+</div>
+
+<div class="storyline-item">
+  <h3>Hamilton 在 Ferrari 的救贖之年</h3>
+  <p>七屆冠軍去年轉投 Ferrari 表現不如預期。2026 是證明自己的關鍵一年，否則可能成為最後一舞。Leclerc 渴望首座冠軍，隊內競爭火花四射。</p>
+</div>
+
+<div class="storyline-item">
+  <h3>Verstappen 逆境求存 &mdash; Red Bull-Ford 引擎初啟</h3>
+  <p>四屆冠軍面對 Red Bull 自製 Ford 引擎的可靠性挑戰。澳洲站 Hadjar 引擎起火令人擔憂，但 Verstappen 從後方殺到第六展現實力。他在鈴鹿向來表現出色。</p>
+</div>
+
+<div class="storyline-item">
+  <h3>Honda 回家了 &mdash; Aston Martin 的鈴鹿首演</h3>
+  <p>鈴鹿是 Honda 的家！Honda 與 Aston Martin 新合作加上傳奇設計師 Adrian Newey，野心不小。但季前測試電池問題限制里程，日本站是重要考驗。</p>
+</div>
+
+<div class="storyline-item">
+  <h3>Cadillac &mdash; 全新美國車隊的誕生</h3>
+  <p>GM 支持的 Cadillac 是 2016 年以來首支全新車隊。使用 Ferrari 引擎，由 P&eacute;rez 和 Bottas 駕駛。季前測試表現出人意料 &mdash; 比 Aston Martin 多跑 200 圈。</p>
+</div>
+
+<div class="storyline-item">
+  <h3>Audi 首戰 &amp; 18 歲新星 Lindblad</h3>
+  <p>Audi 以自製動力單元正式參戰。本季唯一新秀 Arvid Lindblad 年僅 18 歲，首戰即拿分。Red Bull 青訓最新產品，未來可期。</p>
+</div>
+
+<!-- ===== SCHEDULE ===== -->
+<h2 class="section-title">鈴鹿週末賽程表（日本時間 JST）</h2>
+
+<div class="schedule-day no-break">
+  <div class="day-header">
+    <span class="day-badge">3/27 FRI</span>
+    <span class="day-label">自由練習日</span>
+  </div>
+  <table class="schedule-table">
+    <tr><td>11:30 - 12:30</td><td class="f1-session">F1 自由練習 1（FP1）</td></tr>
+    <tr><td>13:00 - 13:45</td><td>Porsche Carrera Cup Japan 練習</td></tr>
+    <tr><td>15:00 - 16:00</td><td class="f1-session">F1 自由練習 2（FP2）</td></tr>
+    <tr><td>16:30 - 17:00</td><td>Ferrari Challenge Japan 排位</td></tr>
+  </table>
+</div>
+
+<div class="schedule-day no-break">
+  <div class="day-header">
+    <span class="day-badge">3/28 SAT</span>
+    <span class="day-label">排位賽日</span>
+  </div>
+  <table class="schedule-table">
+    <tr><td>09:55 - 10:30</td><td>Ferrari Challenge Japan 第一場</td></tr>
+    <tr><td>11:30 - 12:30</td><td class="f1-session">F1 自由練習 3（FP3）</td></tr>
+    <tr><td>13:00 - 13:30</td><td>Porsche Carrera Cup Japan 排位</td></tr>
+    <tr><td>15:00 - 16:00</td><td class="f1-session">F1 排位賽（Qualifying）</td></tr>
+  </table>
+</div>
+
+<div class="schedule-day no-break">
+  <div class="day-header">
+    <span class="day-badge">3/29 SUN</span>
+    <span class="day-label">正賽日</span>
+  </div>
+  <table class="schedule-table">
+    <tr><td>09:40 - 10:15</td><td>Ferrari Challenge Japan 第二場</td></tr>
+    <tr><td>10:55 - 11:30</td><td>Porsche Carrera Cup Japan 正賽</td></tr>
+    <tr><td>12:00 - 12:30</td><td class="f1-session">F1 車手巡遊</td></tr>
+    <tr><td>13:44 - 13:46</td><td>國歌演唱</td></tr>
+    <tr><td><strong>14:00</strong></td><td class="highlight">F1 日本大獎賽正式開賽 &mdash; 53 圈 / 5.807km</td></tr>
+  </table>
+</div>
+
+<!-- ===== TIPS ===== -->
+<div class="page-break"></div>
+<h2 class="section-title">觀賽實用須知</h2>
+
+<div class="tip-grid">
+  <div class="tip-item">
+    <h4>天氣準備</h4>
+    <p>三月底鈴鹿約 10-18°C，日夜溫差大。攜帶多層衣物、防風外套和雨具。鈴鹿以多變天氣聞名，雨戰隨時可能發生。</p>
+  </div>
+  <div class="tip-item">
+    <h4>拍照建議</h4>
+    <p>B2 Upper 無防護網遮擋，絕佳拍攝位置。長焦鏡頭 200mm+ 捕捉入彎動態。手機建議連拍模式。</p>
+  </div>
+  <div class="tip-item">
+    <h4>飲食</h4>
+    <p>賽場有豐富日本美食攤（拉麵、章魚燒等），GP 廣場選擇最多。避開高峰時段，也可自帶輕食飲料。</p>
+  </div>
+  <div class="tip-item">
+    <h4>聽覺保護</h4>
+    <p>F1 引擎聲浪震撼，B2 看台正對煞車區。建議攜帶耳塞，尤其家中有小朋友。</p>
+  </div>
+  <div class="tip-item">
+    <h4>官方 App</h4>
+    <p>下載 F1 官方 App 可即時觀看計時、車手無線電和策略資訊。搭配大螢幕不遺漏任何動態。</p>
+  </div>
+  <div class="tip-item">
+    <h4>散場交通</h4>
+    <p>賽後散場擁擠，建議使用 1st Corner Gate（離 B2 較近）或賽後多留 30-60 分鐘等人潮散去。</p>
+  </div>
+</div>
+
+<div class="callout" style="margin-top: 14px;">
+  <strong>從新加坡到鈴鹿的提醒：</strong>不同於新加坡夜間街道賽，鈴鹿是下午比賽。新規則讓車輛在電力模式下更安靜，但切換燃油動力時聲浪更震撼。加上主動空力套件翼片在直線上「打開」的視覺效果，今年觀賽體驗截然不同！
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="footer">
+  <p>2026 F1 日本大獎賽觀賽指南 | 製作於 2026/3/8</p>
+  <p>資料來源：Formula1.com &middot; Suzuka Circuit &middot; The Race &middot; ESPN</p>
+  <p style="margin-top: 4px;">中國大獎賽（R02, 3/15）結果尚未出爐，請賽前再查看最新積分。</p>
+</div>
+
+</body>
+</html>
